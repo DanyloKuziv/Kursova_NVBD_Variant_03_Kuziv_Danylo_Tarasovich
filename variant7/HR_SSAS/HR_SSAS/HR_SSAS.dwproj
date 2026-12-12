@@ -1,0 +1,26 @@
+﻿<Project xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0">
+  <ProductVersion>16.0.21152.0</ProductVersion>
+  <SchemaVersion>9.0.2.10</SchemaVersion>
+  <Database><Name>HR_SSAS.database</Name><FullPath>HR_SSAS.database</FullPath></Database>
+  <Cubes><ProjectItem><Name>HR DW.cube</Name><FullPath>HR DW.cube</FullPath><Dependencies><ProjectItem><Name>HR DW.partitions</Name><FullPath>HR DW.partitions</FullPath></ProjectItem></Dependencies></ProjectItem></Cubes>
+  <Dimensions><ProjectItem><Name>Date.dim</Name><FullPath>Date.dim</FullPath></ProjectItem><ProjectItem><Name>Employee.dim</Name><FullPath>Employee.dim</FullPath></ProjectItem><ProjectItem><Name>Department.dim</Name><FullPath>Department.dim</FullPath></ProjectItem><ProjectItem><Name>Position.dim</Name><FullPath>Position.dim</FullPath></ProjectItem><ProjectItem><Name>Vacation Type.dim</Name><FullPath>Vacation Type.dim</FullPath></ProjectItem><ProjectItem><Name>Termination Reason.dim</Name><FullPath>Termination Reason.dim</FullPath></ProjectItem></Dimensions>
+  <DataSources><ProjectItem><Name>HRDW.ds</Name><FullPath>HRDW.ds</FullPath></ProjectItem></DataSources>
+  <DataSourceViews><ProjectItem><Name>HRDW.dsv</Name><FullPath>HRDW.dsv</FullPath></ProjectItem></DataSourceViews>
+  <Configurations>
+    <Configuration>
+      <Name>Development</Name>
+      <Options>
+        <ConnectionMappings><ConfigurationSetting><Id>HRDW</Id><Name>HRDW</Name><Value xsi:type="xsd:string">Provider=MSOLEDBSQL.1;Data Source=.\LOCALHOST;Integrated Security=SSPI;Initial Catalog=HRDW;Connect Timeout=60</Value></ConfigurationSetting></ConnectionMappings>
+        <ConnectionSecurityMappings><ConfigurationSetting><Id>HRDW</Id><Name>HRDW</Name><Value xsi:type="xsd:int">0</Value></ConfigurationSetting></ConnectionSecurityMappings>
+      </Options>
+      <DeploymentTarget>
+        <Database>HR_SSAS</Database>
+        <Server>localhost\LOCALHOST</Server>
+      </DeploymentTarget>
+      <DeploymentOptions>
+        <ProcessingOption>Full</ProcessingOption>
+        <DeploymentMode>DeployAll</DeploymentMode>
+      </DeploymentOptions>
+    </Configuration>
+  </Configurations>
+</Project>
